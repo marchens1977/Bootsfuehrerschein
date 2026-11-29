@@ -1,4 +1,4 @@
-// Hilfsprogramm: macht ein Bildschirmfoto der App in Handy-Größe (wie Marcs Samsung, 360 Pixel breit).
+// Hilfsprogramm: macht ein Bildschirmfoto der App in Handy-Größe (wie das Samsung des Nutzers, 360 Pixel breit).
 // Benutzt die echten Folgen aus dem Ordner folgen/ und öffnet den Player (Folge 1).
 // Aufruf:  node werkzeuge/bildschirmfoto.mjs [Ziel.png] [Breite] [--spielt]
 //          --spielt: Foto während der Wiedergabe (bei Sekunde 150), sonst pausiert am Anfang

@@ -1,20 +1,20 @@
 # CLAUDE.md – Projekt-Tagebuch „Bootsführerschein-Podcast“
 
-## Grundregeln für die Zusammenarbeit (von Marc)
-- Marc baut Apps als Hobby mit KI und hat nie programmiert. Alles auf **Deutsch, in einfachen Worten** erklären. Fachbegriffe vermeiden oder kurz erklären.
+## Grundregeln für die Zusammenarbeit (vom Nutzer)
+- Der Nutzer baut Apps als Hobby mit KI und hat nie programmiert. Alles auf **Deutsch, in einfachen Worten** erklären. Fachbegriffe vermeiden oder kurz erklären.
 - Kleine, nummerierte Schritte mit **„Du machst:“** und **„Ich mache:“**.
-- Marc hat nur ein Samsung-Handy und einen Raspberry Pi 400, **keinen PC**. Er arbeitet nur über GitHub (Konto marchens1977). Befehle für den Raspberry Pi immer komplett zum Kopieren angeben und erklären.
+- Der Nutzer hat nur ein Samsung-Handy und einen Raspberry Pi 400, **keinen PC**. Er arbeitet nur über GitHub (Konto marchens1977). Befehle für den Raspberry Pi immer komplett zum Kopieren angeben und erklären.
 - Wenn etwas unklar ist: kurz nachfragen statt raten. Vor größeren Änderungen in 2–3 Sätzen sagen, was geplant ist.
-- **Vor jeder Code-Änderung fragen:** direkt auf `main` speichern oder Branch + Pull Request (den Marc selbst merged)? Nach jeder Änderung sagen, ob Marc noch etwas tun muss (z. B. mergen), damit sie in der App ankommt.
+- **Vor jeder Code-Änderung fragen:** direkt auf `main` speichern oder Branch + Pull Request (den der Nutzer selbst merged)? Nach jeder Änderung sagen, ob der Nutzer noch etwas tun muss (z. B. mergen), damit sie in der App ankommt.
 - **Nichts löschen oder überschreiben, ohne vorher zu fragen.**
 - Keine Schlüssel, Passwörter oder persönlichen Daten in Code oder Repository. Vorher Bescheid sagen, wenn etwas Geld kostet (API-Guthaben, Abos, Credits). Bei ElevenLabs immer nur **eine** Variante erzeugen.
 - Nur „funktioniert“ melden, wenn es wirklich getestet wurde. Offen sagen, was ungetestet ist.
 - Tests und Hilfsprogramme im Repository speichern, hier beschreiben und nach jeder Änderung laufen lassen.
-- Am Ende jeder Aufgabe: kurz sagen, was geändert wurde, was Marc tun/testen soll und wo der Link zur App ist.
+- Am Ende jeder Aufgabe: kurz sagen, was geändert wurde, was der Nutzer tun/testen soll und wo der Link zur App ist.
 
 ## Zweck der App
-Marc lernt für den **Sportbootführerschein Binnen und See** (beide Prüfungen möglichst auf einmal) – und zwar nur per Audio: im Auto oder abends.
-Die Lern-Podcasts erstellt Marc mit Claude im Chat (Texte nach den amtlichen Prüfungsfragen von ELWIS, vertont mit ElevenLabs).
+Der Nutzer lernt für den **Sportbootführerschein Binnen und See** (beide Prüfungen möglichst auf einmal) – und zwar nur per Audio: im Auto oder abends.
+Die Lern-Podcasts erstellt der Nutzer mit Claude im Chat (Texte nach den amtlichen Prüfungsfragen von ELWIS, vertont mit ElevenLabs).
 **Diese App spielt die fertigen MP3s nur ab.** Sie erzeugt keine Sprache und braucht keinen ElevenLabs-Zugang.
 
 Format jeder Folge: 5–10 Minuten, ein Thema. Kurz erklärt → Prüfungsfrage → Pause zum Mitdenken → Antwort → Merksatz. Am Ende die 3 wichtigsten Merksätze.
@@ -26,14 +26,14 @@ Reihenfolge: erst **Basis** (gilt für Binnen und See), dann **See**, dann **Bin
 ## Aktueller Stand (24.11.2026)
 - App fertig gebaut: Liste, Filter, Player, Weiterhören, Fortschritt, Geschwindigkeit, automatisch weiter / wiederholen, Sperrbildschirm-Steuerung, Export/Import, Offline-Speicher, installierbar (PWA).
 - `folgen/folgen.json` enthält Folge 1 „Lichter und Signale“ und Folge 2 „Ausweichen und Begegnen“ (beide Basis, je 2 Teile).
-- MP3s von Folge 1 sind da: `folge-01-a.mp3` (4:04) + `folge-01-b.mp3` (2:17) = **6:21 Min.** Marc hatte sie versehentlich in den Hauptordner hochgeladen, Claude hat sie nach `folgen/` verschoben. Übergang A → B mit den echten Dateien im Test-Browser geprüft.
-- **GitHub Pages ist eingeschaltet** (24.11.2026). Die Veröffentlichung („pages build and deployment“ im Reiter Actions) ist für den Stand mit Folge 2 erfolgreich gelaufen, und Marc kann die App öffnen. Claude-Sitzungen können github.io nicht aufrufen (Netzwerk gesperrt). Darum prüft Claude die Veröffentlichung über die Actions auf GitHub, nicht über die Seite selbst.
+- MP3s von Folge 1 sind da: `folge-01-a.mp3` (4:04) + `folge-01-b.mp3` (2:17) = **6:21 Min.** Der Nutzer hatte sie versehentlich in den Hauptordner hochgeladen, Claude hat sie nach `folgen/` verschoben. Übergang A → B mit den echten Dateien im Test-Browser geprüft.
+- **GitHub Pages ist eingeschaltet** (24.11.2026). Die Veröffentlichung („pages build and deployment“ im Reiter Actions) ist für den Stand mit Folge 2 erfolgreich gelaufen, und der Nutzer kann die App öffnen. Claude-Sitzungen können github.io nicht aufrufen (Netzwerk gesperrt). Darum prüft Claude die Veröffentlichung über die Actions auf GitHub, nicht über die Seite selbst.
 - **Folge 2** am 24.11.2026 komplett aus Google Drive geholt (MP3s + Manuskript): `folge-02-a.mp3` (3:31) + `folge-02-b.mp3` (3:06) = **6:38 Min.** In Drive hießen die MP3s `folge-2-a.mp3` / `folge-2-b.mp3` (ohne führende Null); Claude hat sie beim Kopieren richtig benannt. Teil a: 3.300 Zeichen, Teil b: 2.863 Zeichen. Quelle: ELWIS-Basisfragen 14, 15, 34, 36, 37, 61.
 - Manuskript von Folge 1 liegt als `texte/folge-01.md` im Repository (aus Google Drive geholt). Teil a: 3.661 Zeichen, Teil b: 1.970 Zeichen. Quelle: ELWIS-Basisfragen 4, 5, 7, 10, 11, 12, 13, 16, 24, 72.
-- Design auf Marcs Corporate Design umgestellt (Orange & Blau wie die New York Mets).
-- **Fehler behoben (24.11.2026):** Auf Marcs Handy blieb Folge 1 nach Teil A stehen („Gleich geht es weiter mit Teil vier“), auch Play und Vorspringen halfen nicht. Ursache war hier nicht genau nachstellbar (auf dem Test-Computer lief der Wechsel). Die App war aber an mehreren Stellen anfällig, das ist jetzt abgesichert (siehe Entscheidung 11).
-- Der Fix ist am 24.11.2026 auf Marcs Handy getestet: **Die Wiedergabe läuft jetzt durch.**
-- **Design überarbeitet (24.11.2026, siehe Entscheidung 12):** Player-Knöpfe sind auf Marcs Handy oval und klobig gewesen. Jetzt sind sie kreisrund, kleiner und haben eigene Symbole. Außerdem: Balken orange, Tempo als Leiste, Titel einzeilig, „Offline speichern“ passt in den Rand. Auf dem Handy noch nicht angesehen.
+- Design auf das Corporate Design des Nutzers umgestellt (Orange & Blau wie die New York Mets).
+- **Fehler behoben (24.11.2026):** Auf dem Handy des Nutzers blieb Folge 1 nach Teil A stehen („Gleich geht es weiter mit Teil vier“), auch Play und Vorspringen halfen nicht. Ursache war hier nicht genau nachstellbar (auf dem Test-Computer lief der Wechsel). Die App war aber an mehreren Stellen anfällig, das ist jetzt abgesichert (siehe Entscheidung 11).
+- Der Fix ist am 24.11.2026 auf dem Handy des Nutzers getestet: **Die Wiedergabe läuft jetzt durch.**
+- **Design überarbeitet (24.11.2026, siehe Entscheidung 12):** Player-Knöpfe sind auf dem Handy des Nutzers oval und klobig gewesen. Jetzt sind sie kreisrund, kleiner und haben eigene Symbole. Außerdem: Balken orange, Tempo als Leiste, Titel einzeilig, „Offline speichern“ passt in den Rand. Auf dem Handy noch nicht angesehen.
 - Alle automatischen Tests laufen durch (siehe unten).
 
 ## Wichtige Entscheidungen
@@ -60,7 +60,7 @@ Reihenfolge: erst **Basis** (gilt für Binnen und See), dann **See**, dann **Bin
 10. **Gespeicherte Daten** liegen im Browser-Speicher (`localStorage`, Schlüssel `bfp-daten-v1`). Export/Import als JSON-Datei. Import fragt vorher, weil er den aktuellen Stand ersetzt.
 
 ## Google Drive (Austausch zwischen Claude-Chat und Claude Code)
-Neue Folgen (MP3s + Manuskript) kommen zuerst in Marcs Google Drive, Claude Code holt sie von dort ins Repository.
+Neue Folgen (MP3s + Manuskript) kommen zuerst in das Google Drive des Nutzers, Claude Code holt sie von dort ins Repository.
 | Ordner | Link |
 |---|---|
 | Bootsführerschein (Hauptordner) | https://drive.google.com/drive/folders/1OTZ_CjS2TqEH-52egq04CnHjRDk3vslF |
@@ -141,7 +141,7 @@ Auf GitHub läuft `pruefe-folgen.mjs` automatisch bei jeder Änderung (Reiter �
 - [ ] Ideen für später: Schlaf-Timer, Lesezeichen/Kapitel, „nur ungehörte Folgen“.
 
 ### Veröffentlichung auf YouTube und Spotify – bitte zuerst lesen
-Wenn Marc wieder nach YouTube oder Spotify fragt, gilt Folgendes (Stand 24.11.2026):
+Wenn der Nutzer wieder nach YouTube oder Spotify fragt, gilt Folgendes (Stand 24.11.2026):
 - Geplant: alle Folgen **kostenlos** auf YouTube und Spotify veröffentlichen.
 - Schon geklärt: Quellen nur amtlich (ELWIS), Stimme „Marco“ ohne Einschränkungen (2 Jahre Kündigungsfrist), ElevenLabs-Konto war beim Vertonen immer bezahlt. Einzelheiten stehen unten.
 - Noch offen: ELWIS-Nutzungshinweise lesen. Hinweis „KI-Stimme (ElevenLabs)“ in jede Beschreibung schreiben.
@@ -154,13 +154,13 @@ Ziel: Alle Folgen später kostenlos auf YouTube und Spotify veröffentlichen.
 - **Wörtliche Übernahmen:** Die Prüfungsfragen sind teils fast wörtlich aus ELWIS (gewollt, damit man sie in der Prüfung wiedererkennt). Erklärungen und Merksätze hat Claude laut Notizen selbst formuliert. Keine Stelle gefunden, die nach Lehrbuch oder Kursunterlage klingt. **Nicht prüfbar:** ein echter Textvergleich mit ONWATER oder Lehrbüchern (Texte liegen nicht vor), was im Claude-Chat hineinkopiert wurde, und ob die MP3s genau dem Manuskript entsprechen (Abschreiben würde Guthaben kosten).
 - **Stimme:** „Marco – Warm & Friendly Narrator“, voice_id `xpx2H2DghGxsTBJ1pQO1`. Laut ElevenLabs eine **Library-Stimme** (Kategorie „professional“, also die Stimme eines echten Sprechers aus der Voice Library). Keine Standardstimme, nicht selbst erstellt. Link: https://elevenlabs.io/app/voice-library?voiceId=xpx2H2DghGxsTBJ1pQO1
 - **Tarif:** ElevenLabs „Starter“ (bezahlt). Der erlaubt laut ElevenLabs normalerweise auch kommerzielle Veröffentlichung. Das ist eine Einschätzung und keine Rechtsberatung.
-- **Ergebnis:** Im Projekt spricht nichts gegen die Veröffentlichung. Diese Punkte muss Marc noch selbst prüfen:
-  - [x] War der Starter-Tarif schon aktiv, als Folge 1 und 2 vertont wurden? **Ja, laut Marc (24.11.2026): Er hatte von Anfang an ein bezahltes ElevenLabs-Konto, auch beim Vertonen aller bisherigen Folgen.**
-  - [x] Auf der Seite der Stimme „Marco“ in ElevenLabs nachsehen, ob der Sprecher Einschränkungen festgelegt hat. **Geprüft am 24.11.2026 per Screenshot von Marc:** „2 Jahre-Benachrichtigung“ (Kündigungsfrist 2 Jahre: Zieht der Sprecher die Stimme zurück, darf Marc sie noch 2 Jahre nutzen), 358 Benutzer, keine Einschränkung und kein Hinweis „nicht kommerziell“ angezeigt, keine Live-Moderation. Die Beschreibung nennt ausdrücklich Lernmaterial („educational materials, e-learning“). Vom Sprecher her spricht also nichts gegen YouTube und Spotify.
+- **Ergebnis:** Im Projekt spricht nichts gegen die Veröffentlichung. Diese Punkte muss der Nutzer noch selbst prüfen:
+  - [x] War der Starter-Tarif schon aktiv, als Folge 1 und 2 vertont wurden? **Ja, laut Nutzer (24.11.2026): Er hatte von Anfang an ein bezahltes ElevenLabs-Konto, auch beim Vertonen aller bisherigen Folgen.**
+  - [x] Auf der Seite der Stimme „Marco“ in ElevenLabs nachsehen, ob der Sprecher Einschränkungen festgelegt hat. **Geprüft am 24.11.2026 per Screenshot vom Nutzer:** „2 Jahre-Benachrichtigung“ (Kündigungsfrist 2 Jahre: Zieht der Sprecher die Stimme zurück, darf der Nutzer sie noch 2 Jahre nutzen), 358 Benutzer, keine Einschränkung und kein Hinweis „nicht kommerziell“ angezeigt, keine Live-Moderation. Die Beschreibung nennt ausdrücklich Lernmaterial („educational materials, e-learning“). Vom Sprecher her spricht also nichts gegen YouTube und Spotify.
   - [ ] Nutzungshinweise auf ELWIS zum Fragenkatalog lesen (vermutlich frei nutzbares amtliches Werk, aber nicht bestätigt).
   - [ ] Bei YouTube und Spotify in die Beschreibung schreiben: „Gesprochen mit einer KI-Stimme (ElevenLabs)“.
 
-## Test-Liste für Marc (am Handy abhaken)
+## Test-Liste für den Nutzer (am Handy abhaken)
 **Grundlagen**
 - [ ] App-Link öffnet sich im Handy-Browser (Chrome oder Samsung Internet)
 - [ ] Folge 1 zeigt Titel, „Basis“ und die Gesamtlänge (beide Teile zusammen)
