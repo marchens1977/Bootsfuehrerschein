@@ -1,7 +1,7 @@
 # Folge 3: Tanken, Gas und Feuer
 
 - Bereich: Basis (gilt für Binnen und See)
-- Teile: folge-03-a.mp3, folge-03-b.mp3
+- Teile: folge-03-a.mp3 (3:27), folge-03-b.mp3 (4:15)
 - Quelle: Amtlicher Fragenkatalog ELWIS, Basisfragen (Stand 01. August 2023). Verwendete Fragen: 43, 49, 62, 63, 64, 68, 69
 - Vertonung: ElevenLabs, Stimme „Marco – Warm & Friendly Narrator“ (voice_id xpx2H2DghGxsTBJ1pQO1), Modell eleven_v4, je Teil eine Variante
 - Hinweis: Text in eckigen Klammern sind Anweisungen an die Stimme (Pausen, Tonfall) und werden nicht gesprochen.

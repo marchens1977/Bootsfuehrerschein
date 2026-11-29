@@ -11,10 +11,12 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
   Reihenfolge: erst **Basis**, dann **See**, dann **Binnen**.
 - **App:** https://marchens1977.github.io/Bootsfuehrerschein/ · **Repository:** öffentlich
 
-## 2. Weitermachen hier (Stand 24.11.2026)
+## 2. Weitermachen hier (Stand 29.11.2026)
 - App fertig (Liste, Filter, Player, Weiterhören, Fortschritt, Tempo, automatisch weiter, Sperrbildschirm, Export/Import,
   offline, installierbar). Teilwechsel-Fehler behoben und am Handy getestet ✅. Design-Feinschliff am Handy noch nicht angesehen.
-- Folgen: **1 „Lichter und Signale“** (6:21) und **2 „Ausweichen und Begegnen“** (6:38), beide Basis, je 2 Teile.
+- Folgen: **1 „Lichter und Signale“** (6:21), **2 „Ausweichen und Begegnen“** (6:38), **3 „Tanken, Gas und Feuer“**
+  (7:41, erstmals komplett von Claude geschrieben und vertont, 29.11.), alle Basis, je 2 Teile.
+- Der Nutzer liest die Manuskripte nicht selbst: Claude wählt Thema und Fragen, schreibt und vertont (nach Freigabe der Credits).
 - Nächstes: weitere Folgen; App auf dem Handy und im Auto testen; Veröffentlichung auf YouTube/Spotify vorbereiten.
 
 ## 3. Grundregeln (Kurzfassung) + Besonderheiten
@@ -50,6 +52,14 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
 - **Vertonung (alle Folgen gleich):** ElevenLabs, Stimme „Marco – Warm & Friendly Narrator“ (`xpx2H2DghGxsTBJ1pQO1`),
   Modell `eleven_v4`, max. 5.000 Zeichen je Teil, **eine** Variante, bezahltes Konto.
 - **Quellen:** nur amtlich (ELWIS, Gesetze) – keine Kurs-, Video-, App- oder Lehrbuchtexte. Quellen im Manuskript eintragen.
+- **Amtliche Kataloge (Stand 01.08.2023) liegen als PDF in Drive `texte`:** `Fragenkatalog-Binnen-August-2023.pdf`
+  (`1SnWyG2FVXHQNKb27oNlsC4PkX7Yi6nub`, Basis 1–72, Binnen 73–253, Segeln 254–300) und `Fragenkatalog-See-August-2023.pdf`
+  (`1N_lLQfRmabsCbyeO85c8qcy4eRy8Fn6b`). Lesen mit `read_file_content` (Ergebnis zu groß → Datei, mit `jq -r .fileContent`).
+  elwis.de selbst ist in Claude-Sitzungen gesperrt. Bildfragen (Tafelzeichen, Lichter 16–30) fehlen im Text als Bild.
+- **Basisfragen schon verwendet:** 4, 5, 7, 10–16, 24, 34, 36, 37, 43, 49, 61, 62, 63, 64, 68, 69, 72.
+  Ideen für später: Grundregeln (1, 2, 3, 6, 8, 9, 59, 70, 72), Motor/Propeller (41, 44–48, 50–57), Anlegen/Ankern (35, 39, 40),
+  Umwelt (31–33, 38), Gas Betrieb (65, 66), Rettungsmittel/Wetter (67, 71).
+- **Kosten:** etwa 1 Credit je Zeichen (Folge 3: 6.853 Credits ≈ 1,37 $). Starter-Tarif: 40.000 Credits/Monat, Neustart am 18.
 
 ## 6. Aufbau und Tests
 `index.html`, `css/style.css`, `js/zeitleiste.js`, `js/app.js`, `sw.js`, `manifest.webmanifest`, `icons/`,
@@ -60,7 +70,7 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
 
 ## 7. Offene Punkte
 - [ ] Alles auf dem Handy und im Auto testen (Liste unten).
-- [ ] Weitere Folgen (Basis, dann See, dann Binnen).
+- [ ] Weitere Folgen (Basis, dann See, dann Binnen). Folge 3 am Handy anhören (Aussprache, Pausen).
 - [ ] Ideen: Schlaf-Timer, Lesezeichen/Kapitel, „nur ungehörte Folgen“.
 - **YouTube/Spotify (kostenlos geplant):** Quellen und Stimme geprüft ✅ (Einzelheiten `VERLAUF.md`). Noch offen:
   [ ] ELWIS-Nutzungshinweise lesen · [ ] Hinweis „Gesprochen mit einer KI-Stimme (ElevenLabs)“ in jede Beschreibung ·

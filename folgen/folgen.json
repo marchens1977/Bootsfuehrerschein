@@ -11,6 +11,12 @@
       "titel": "Ausweichen und Begegnen",
       "bereich": "Basis",
       "teile": ["folge-02-a.mp3", "folge-02-b.mp3"]
+    },
+    {
+      "nummer": 3,
+      "titel": "Tanken, Gas und Feuer",
+      "bereich": "Basis",
+      "teile": ["folge-03-a.mp3", "folge-03-b.mp3"]
     }
   ]
 }
