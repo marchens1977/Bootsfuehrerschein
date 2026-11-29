@@ -16,7 +16,11 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
   offline, installierbar). Teilwechsel-Fehler behoben und am Handy getestet ✅. Design-Feinschliff am Handy noch nicht angesehen.
 - Folgen: **1 „Lichter und Signale“** (6:21), **2 „Ausweichen und Begegnen“** (6:38), **3 „Tanken, Gas und Feuer“**
   (7:41, erstmals komplett von Claude geschrieben und vertont, 29.11.), alle Basis, je 2 Teile.
-- Der Nutzer liest die Manuskripte nicht selbst: Claude wählt Thema und Fragen, schreibt und vertont (nach Freigabe der Credits).
+- Der Nutzer liest die Manuskripte nicht selbst: Claude wählt Thema und Fragen, schreibt, vertont (nach Freigabe der Credits)
+  und lädt die MP3s **selbst** herunter (`content_url` aus `creative_get_flow_run_status`, per `curl`, Link gilt ~3 Std.).
+- Netz-Freigaben (Umgebung „Default“): `elevenlabsusercontent.com`, `elwis.de`, `www.elwis.de` (29.11.2026).
+  **Freigaben/Umgebungs-Änderungen lassen sich in der Handy-App nicht erlauben** (nur „Ablehnen“) → am Pi-Browser
+  claude.ai/code öffnen und dort erlauben.
 - Nächstes: weitere Folgen; App auf dem Handy und im Auto testen; Veröffentlichung auf YouTube/Spotify vorbereiten.
 
 ## 3. Grundregeln (Kurzfassung) + Besonderheiten
@@ -77,6 +81,7 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
   Cover, Kanal, Beschreibungstexte noch nicht gebaut (Cover ohne Mets-Logo, nur Farben).
 
 ## 8. Test-Liste für den Nutzer (am Handy abhaken)
+- [ ] Folge 3 „Tanken, Gas und Feuer“ (7:41) anhören: Aussprache, Pausen, Übergang A → B.
 - [ ] Folge 1 läuft nach „Gleich geht es weiter mit Teil vier“ von selbst mit Teil B weiter – Bildschirm an **und** gesperrt.
 - [ ] Balken und Restzeit gelten für die ganze Folge; ±15 s klappt an der Grenze A/B.
 - [ ] Weiterhören nach App-Neustart; Status Neu → Angefangen → Fertig (Zähler „2×“); Tempo bleibt gemerkt.
