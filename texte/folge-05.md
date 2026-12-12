@@ -1,7 +1,7 @@
 # Folge 5: Motor überwachen und Störungen
 
 - Bereich: Basis (gilt für Binnen und See)
-- Teile: folge-05-a.mp3, folge-05-b.mp3
+- Teile: folge-05-a.mp3 (3:55), folge-05-b.mp3 (4:19)
 - Quelle: Amtlicher Fragenkatalog ELWIS, Basisfragen (Stand 01. August 2023). Verwendete Fragen: 42, 52, 53, 54, 55, 56, 57
 - Vertonung: ElevenLabs, Stimme „Marco – Warm & Friendly Narrator“ (voice_id xpx2H2DghGxsTBJ1pQO1), Modell eleven_v4, je Teil eine Variante
 - Hinweis: Text in eckigen Klammern sind Anweisungen an die Stimme (Pausen, Tonfall) und werden nicht gesprochen.

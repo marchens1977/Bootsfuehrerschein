@@ -23,6 +23,12 @@
       "titel": "Propeller und Radeffekt",
       "bereich": "Basis",
       "teile": ["folge-04-a.mp3", "folge-04-b.mp3"]
+    },
+    {
+      "nummer": 5,
+      "titel": "Motor überwachen und Störungen",
+      "bereich": "Basis",
+      "teile": ["folge-05-a.mp3", "folge-05-b.mp3"]
     }
   ]
 }
