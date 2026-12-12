@@ -1,7 +1,7 @@
 # Folge 4: Propeller und Radeffekt
 
 - Bereich: Basis (gilt für Binnen und See)
-- Teile: folge-04-a.mp3, folge-04-b.mp3
+- Teile: folge-04-a.mp3 (3:43), folge-04-b.mp3 (4:22)
 - Quelle: Amtlicher Fragenkatalog ELWIS, Basisfragen (Stand 01. August 2023). Verwendete Fragen: 41, 44, 45, 46, 47, 48, 50, 51
 - Vertonung: ElevenLabs, Stimme „Marco – Warm & Friendly Narrator“ (voice_id xpx2H2DghGxsTBJ1pQO1), Modell eleven_v4, je Teil eine Variante
 - Hinweis: Text in eckigen Klammern sind Anweisungen an die Stimme (Pausen, Tonfall) und werden nicht gesprochen.
