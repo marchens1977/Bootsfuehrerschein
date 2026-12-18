@@ -11,12 +11,12 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
   Reihenfolge: erst **Basis**, dann **See**, dann **Binnen**.
 - **App:** https://marchens1977.github.io/Bootsfuehrerschein/ · **Repository:** öffentlich
 
-## 2. Weitermachen hier (Stand 12.12.2026)
+## 2. Weitermachen hier (Stand 18.12.2026)
 - App fertig (Liste, Filter, Player, Weiterhören, Fortschritt, Tempo, automatisch weiter, Sperrbildschirm, Export/Import,
   offline, installierbar). Teilwechsel-Fehler behoben und am Handy getestet ✅. Design-Feinschliff am Handy noch nicht angesehen.
 - Folgen: **1 „Lichter und Signale“** (6:21), **2 „Ausweichen und Begegnen“** (6:38), **3 „Tanken, Gas und Feuer“**
   (7:41, erstmals komplett von Claude geschrieben und vertont, 29.11.), **4 „Propeller und Radeffekt“** (8:05, 12.12.),
-  **5 „Motor überwachen und Störungen“** (8:14, 12.12.), alle Basis, je 2 Teile.
+  **5 „Motor überwachen und Störungen“** (8:14, 12.12.), **6 „Grundregeln an Bord“** (8:11, 18.12.), alle Basis, je 2 Teile.
 - Der Nutzer liest die Manuskripte nicht selbst: Claude wählt Thema und Fragen, schreibt, vertont (nach Freigabe der Credits)
   und lädt die MP3s **selbst** herunter (`content_url` aus `creative_get_flow_run_status`, per `curl`, Link gilt ~3 Std.).
 - Netz-Freigaben (Umgebung „Default“): `elevenlabsusercontent.com`, `elwis.de`, `www.elwis.de` (29.11.2026).
@@ -61,10 +61,11 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
   (`1SnWyG2FVXHQNKb27oNlsC4PkX7Yi6nub`, Basis 1–72, Binnen 73–253, Segeln 254–300) und `Fragenkatalog-See-August-2023.pdf`
   (`1N_lLQfRmabsCbyeO85c8qcy4eRy8Fn6b`). Lesen mit `read_file_content` (Ergebnis zu groß → Datei, mit `jq -r .fileContent`).
   elwis.de selbst ist in Claude-Sitzungen gesperrt. Bildfragen (Tafelzeichen, Lichter 16–30) fehlen im Text als Bild.
-- **Basisfragen schon verwendet:** 4, 5, 7, 10–16, 24, 34, 36, 37, 41–57, 61, 62, 63, 64, 68, 69, 72.
-  Ideen für später: Grundregeln (1, 2, 3, 6, 8, 9, 59, 70, 72), Anlegen/Ankern (35, 39, 40),
+- **Basisfragen schon verwendet:** 1–16, 24, 34, 36, 37, 41–57, 59, 61, 62, 63, 64, 68, 69, 70, 72.
+  Ideen für später: Anlegen/Ankern/Verlassen (35, 39, 40, 60),
   Umwelt (31–33, 38), Gas Betrieb (65, 66), Rettungsmittel/Wetter (67, 71).
-- **Kosten:** Folge 3: 6.853 Credits ≈ 1,37 $; Folge 4 (7.620 Zeichen) nur 3.810 Credits ≈ 0,76 $ (etwa 0,5 Credit je Zeichen); Folge 5: 3.729 Credits. Starter-Tarif: 40.000 Credits/Monat, Neustart am 18.
+- **Kosten:** Folge 3: 6.853 Credits ≈ 1,37 $; Folge 4 (7.620 Zeichen) nur 3.810 Credits ≈ 0,76 $ (etwa 0,5 Credit je Zeichen); Folge 5: 3.729 Credits; Folge 6: 3.694 Credits. Starter-Tarif: Neustart am 18.; nicht verbrauchte Credits werden automatisch mitgenommen
+  (bis zum Doppelten des Monatsguthabens, nur solange der Tarif bleibt). Stand 18.12.2026: 35.144 Credits vor Folge 6.
 
 ## 6. Aufbau und Tests
 `index.html`, `css/style.css`, `js/zeitleiste.js`, `js/app.js`, `sw.js`, `manifest.webmanifest`, `icons/`,
@@ -85,6 +86,7 @@ entstehen im Claude-Chat (Texte nach den amtlichen ELWIS-Prüfungsfragen) und we
 - [ ] Folge 3 „Tanken, Gas und Feuer“ (7:41) anhören: Aussprache, Pausen, Übergang A → B.
 - [ ] Folge 4 „Propeller und Radeffekt“ (8:05) anhören: Aussprache (Backbord, Radeffekt, Schraubenstrom), Übergang A → B.
 - [ ] Folge 5 „Motor überwachen und Störungen“ (8:14) anhören: Aussprache (Impeller, Seeventil, Quickstopp).
+- [ ] Folge 6 „Grundregeln an Bord“ (8:11) anhören: Aussprache (Luv, Lee, Promille, Kilowatt), Übergang A → B.
 - [ ] Folge 1 läuft nach „Gleich geht es weiter mit Teil vier“ von selbst mit Teil B weiter – Bildschirm an **und** gesperrt.
 - [ ] Balken und Restzeit gelten für die ganze Folge; ±15 s klappt an der Grenze A/B.
 - [ ] Weiterhören nach App-Neustart; Status Neu → Angefangen → Fertig (Zähler „2×“); Tempo bleibt gemerkt.

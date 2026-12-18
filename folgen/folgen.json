@@ -29,6 +29,12 @@
       "titel": "Motor überwachen und Störungen",
       "bereich": "Basis",
       "teile": ["folge-05-a.mp3", "folge-05-b.mp3"]
+    },
+    {
+      "nummer": 6,
+      "titel": "Grundregeln an Bord",
+      "bereich": "Basis",
+      "teile": ["folge-06-a.mp3", "folge-06-b.mp3"]
     }
   ]
 }

@@ -1,7 +1,7 @@
 # Folge 6: Grundregeln an Bord
 
 - Bereich: Basis (gilt für Binnen und See)
-- Teile: folge-06-a.mp3, folge-06-b.mp3
+- Teile: folge-06-a.mp3 (3:35), folge-06-b.mp3 (4:35)
 - Quelle: Amtlicher Fragenkatalog ELWIS, Basisfragen (Stand 01. August 2023). Verwendete Fragen: 1, 2, 3, 6, 8, 9, 59, 70
 - Vertonung: ElevenLabs, Stimme „Marco – Warm & Friendly Narrator“ (voice_id xpx2H2DghGxsTBJ1pQO1), Modell eleven_v4, je Teil eine Variante
 - Hinweis: Text in eckigen Klammern sind Anweisungen an die Stimme (Pausen, Tonfall) und werden nicht gesprochen.
